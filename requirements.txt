@@ -1,0 +1,9 @@
+numpy
+langchain
+langchain_groq
+langchain_community
+langchain_core
+pymongo
+fastapi
+uvicorn
+python-multipart
